@@ -4,7 +4,10 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 # load environment variables from a .env file if it exists
-load_dotenv()
+try:
+    load_dotenv()
+except Exception:
+    pass
 
 BOTUSERNAME = os.getenv("botusername", "")
 BOTPASSWORD = os.getenv("botpassword", "")
