@@ -1,3 +1,4 @@
 editors_stats_dump
 .env
 *.pyc
+toolforge/shs/deploy_repo.sh
